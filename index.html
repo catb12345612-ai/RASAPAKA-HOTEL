@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate Rasapaka 5 Stars</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #faf7f2;
+            color: #2b221e;
+            text-align: center;
+            padding: 15px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: #ffffff;
+            padding: 20px 15px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 440px;
+            width: 100%;
+            box-sizing: border-box;
+            border: 1px solid #efe4dc;
+        }
+        h1 { 
+            font-size: 20px; 
+            color: #b83b1b; 
+            margin-top: 0; 
+            margin-bottom: 5px; 
+        }
+        p { 
+            color: #73645e; 
+            font-size: 13px; 
+            margin-bottom: 15px; 
+            line-height: 1.4; 
+        }
+        .scroll-container {
+            max-height: 400px;
+            overflow-y: auto;
+            text-align: left;
+            padding-right: 5px;
+            margin-bottom: 15px;
+        }
+        .review-option {
+            background: #fffaf7;
+            padding: 12px 14px;
+            border-radius: 8px;
+            color: #3b2f2b;
+            margin-bottom: 12px;
+            border-left: 4px solid #b83b1b;
+            font-size: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .review-text {
+            line-height: 1.4;
+        }
+        .btn {
+            background-color: #b83b1b;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            font-size: 11px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            align-self: flex-end;
+            transition: background-color 0.2s;
+        }
+        .btn:hover {
+            background-color: #962f13;
+        }
+        .success {
+            color: #137333;
+            font-size: 13px;
+            margin-top: 10px;
+            display: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Rate Us ⭐⭐⭐⭐⭐</h1>
+        <p>Choose a detailed review below, tap copy & open Google Maps:</p>
+        
+        <div class="scroll-container">
+            <div class="review-option">
+                <span class="review-text">"The chicken biryani at Rasapaka is aromatic, flavorful, and cooked to absolute perfection!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Their morning tiffin and breakfast spread are fresh, hot, and delightfully authentic."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The hot cutting chai here is legendary—rich, perfectly spiced, and refreshing."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The restaurant ambience is warm, welcoming, and wonderfully family-friendly."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Mutton biryani is rich in spices with tender meat that melts in your mouth."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Crispy idlis and hot sambar for breakfast start your day on a high note."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Evening chai paired with their snacks is an absolute mood lifter!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Clean, well-lit dining space with comfortable seating arrangements."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The dum biryani aroma hits you the moment you step inside. Simply irresistible!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Fluffy puris and savory potato curry make breakfast here a morning ritual."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The adrak chai is brewed to perfection with just the right punch of ginger."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Traditional decor elements blended with modern comfort create a great vibe."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Generous meat portions and well-balanced spices in every single plate of biryani."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Hot upma and crispy dosa served fresh during breakfast hours are top-notch."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"You can't miss their special elaichi chai; it's soothing and full of flavor."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Spacious seating ensures privacy and comfort even during rush hours."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Prawn and fish biryani options here are a seafood lover's ultimate dream."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Filter coffee and breakfast items are served piping hot with a smile."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The tea counter has an amazing energy, serving cup after cup of fresh brew."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Calm, peaceful environment that makes dining with family a pleasure."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Special chicken fry piece biryani is crispy on the outside and juicy inside."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The breakfast buffet offers a wide variety of South Indian delicacies."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Bold, strong tea flavor that satisfies every true chai connoisseur."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Immaculate hygiene and cleanliness maintained across tables and counters."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Family pack biryani is huge, delicious, and easily satisfies a hungry group."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Soft vadas and coconut chutney for breakfast are a match made in heaven."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The milk-to-tea ratio in their special chai is spot on—creamy and delicious."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Soft background music adds a very relaxed feel to the dining hall."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Vegetable dum biryani is surprisingly rich, aromatic, and packed with veggies."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Early morning breakfast service is prompt, hot, and very reliable."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"A hot cup of chai after a heavy meal here is the perfect finishing touch."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Gorgeous interior lighting gives Rasapaka a cozy, premium feel."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+        </div>
+
+        <div class="success" id="successMsg">✓ Copied! Tap the button below to open Google Maps.</div>
+    </div>
+
+    <script>
+        function copyAndOpen(button) {
+            const reviewText = button.previousElementSibling.innerText;
+            navigator.clipboard.writeText(reviewText).then(() => {
+                document.getElementById("successMsg").style.display = "block";
+                
+                // Transform button to prevent mobile browser security blockades
+                button.innerText = "Tap to Open Maps ↗";
+                button.style.backgroundColor = "#2e7d32";
+                button.onclick = function() {
+                    // REPLACE THE URL BELOW WITH YOUR VALID GOOGLE MAPS LINK
+                    window.location.href = "https://maps.app.goo.gl/3nwoR39V4jy3JVja6";
+                };
+            }).catch(err => {
+                window.location.href = "https://maps.app.goo.gl/3nwoR39V4jy3JVja6";
+            });
+        }
+    </script>
+</body>
+</html>
